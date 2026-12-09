@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import logoImage from '../assets/jb-logo.png';
+import logoImage from '../assets/jb-logo.jpeg';
 ---
 
 <!-- src/components/Navbar.astro -->
@@ -12,20 +12,21 @@ import logoImage from '../assets/jb-logo.png';
   <!-- <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4"> -->
   <!-- Update your header wrapper from h-20 to h-32 -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-28 flex items-center justify-between gap-4">
-    <!-- Logo scaled by height (h-28 = 112px tall) -->
-    <a
-      href="/"
-      class="logo-link flex items-center h-28 overflow-hidden cursor-pointer shrink-0"
-    >
-      <img
-        id="navbar-logo"
-        src={logoImage.src}
-        alt="JohnBrain Logo"
-        loading="eager"
-        class="h-full w-auto object-contain scale-150"
-        data-cursor="selectable"
-      />
-    </a>
+  <!-- Logo scaled from the left edge without clipping -->
+  <a
+    href="/"
+    class="logo-link flex items-center h-28 cursor-pointer shrink-0"
+  >
+    <img
+      id="navbar-logo"
+      src={logoImage.src}
+      alt="JohnBrain Logo"
+      loading="eager"
+      class="h-full w-auto object-contain scale-150 origin-left"
+      data-cursor="selectable"
+    />
+  </a>
+
 
     <!-- 2. Middle Section: Centered Desktop Links -->
     <nav class="hidden lg:flex items-center justify-center gap-6 xl:gap-8 font-semibold text-[16px]">
